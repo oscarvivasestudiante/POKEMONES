@@ -1,0 +1,58 @@
+/* Simple, minimal CSS: fácil de leer y modificar */
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Arial, Helvetica, sans-serif;color:#122;}
+/* Fondo abstracto: capas de gradientes para un aspecto "poke-like" sin usar Pokémons */
+body{
+	background-color:#f7f7f7;
+	background-image:
+		radial-gradient(circle at 10% 20%, rgba(255,200,120,0.18) 0%, rgba(255,200,120,0.06) 12%, transparent 20%),
+		radial-gradient(circle at 80% 70%, rgba(160,230,200,0.14) 0%, rgba(160,230,200,0.04) 12%, transparent 22%),
+		radial-gradient(circle at 50% 40%, rgba(200,180,255,0.10) 0%, rgba(200,180,255,0.03) 14%, transparent 26%),
+		linear-gradient(180deg, #ffffff 0%, #f3f6f8 60%);
+	background-repeat:no-repeat;
+	background-attachment:fixed;
+}
+.container{max-width:1000px;margin:0 auto;padding:20px}
+header.site-header{background:#fff;border-bottom:1px solid #eee}
+.brand{display:none}
+.site-nav a{margin-left:12px;color:#333;text-decoration:none}
+main{padding:18px 0}
+ h1{font-size:24px;margin:0 0 14px;color:#111}
+.controls{display:flex;gap:8px;align-items:center;margin-bottom:12px}
+.btn{padding:8px 12px;border-radius:8px;border:1px solid transparent;background:#fff;color:#111;cursor:pointer;transition:transform .12s ease,box-shadow .12s ease}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:linear-gradient(90deg,#ffd36b,#ff9aa2);border-color:transparent;color:#081029;box-shadow:0 8px 20px rgba(255,154,162,0.12)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 14px 36px rgba(255,154,162,0.16)}
+.btn-ghost{background:transparent;border:1px solid #e6e6e6;color:#333}
+.btn-ghost:hover{background:#fbfbfb}
+.btn-pill{border-radius:999px;padding:10px 16px}
+
+/* grid simple */
+.pokemon-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.poke-card{background:#fff;border:1px solid #eee;border-radius:10px;padding:10px;text-align:center}
+.poke-image-wrap{height:120px;display:flex;align-items:center;justify-content:center}
+.poke-image-wrap img{max-width:120px;max-height:120px}
+.poke-name{font-weight:700;margin-top:8px;color:#111}
+.poke-id{color:#666;font-size:12px}
+
+/* list simple */
+.all-pokemon-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
+.all-pokemon-item{background:#fff;padding:8px;border-radius:6px;border:1px solid #eee}
+
+/* detail simple */
+.detail-container{background:#fff;padding:14px;border-radius:10px;border:1px solid #eee}
+.detail-container img{max-width:320px;display:block;margin:12px auto}
+
+/* evolutions simple */
+.evolution-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:18px}
+.evolution-card{background:#fff;border:1px solid #eee;padding:12px;border-radius:12px;text-align:center;transition:transform .16s ease,box-shadow .16s ease}
+.evolution-card:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(0,0,0,0.06)}
+.evolution-card img{max-width:180px;border-radius:999px;background:#fff;padding:6px}
+.evolution-card h3{margin-top:10px;margin-bottom:6px;font-size:18px}
+.evolution-card .poke-id{color:#666;font-size:12px;margin-bottom:8px}
+.evolution-card .type-badges{display:flex;gap:8px;justify-content:center}
+.list-link{color:inherit;text-decoration:none}
+.list-link:hover{text-decoration:none}
+
+/* responsive */
+@media (max-width:600px){.container{padding:12px}.pokemon-list{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}}

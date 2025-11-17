@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Detalle del Pokémon</title>
+    <link rel="stylesheet" href="static/style/simple.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <nav class="site-nav" style="margin:0 auto;">
+          <a href="index.html">Aleatorios</a>
+          <a href="list.html">Listado</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px;">
+          <a href="list.html" class="link-btn">← Volver a la lista</a>
+          <!-- Botón para ver evoluciones -->
+          <a id="view-evolutions-btn" href="#" class="btn btn-ghost btn-pill">Ver evoluciones</a>
+        </div>
+        <div id="detail" class="detail-container">
+          <!-- Detalles básicos se muestran aquí -->
+        </div>
+      </div>
+    </main>
+
+    <script src="static/js/detail.js"></script>
+  </body>
+</html>

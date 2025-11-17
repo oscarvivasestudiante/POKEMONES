@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Pokémon aleatorios</title>
+		<!-- Estilo simple (fácil de editar) -->
+		<link rel="stylesheet" href="static/style/simple.css" />
+	</head>
+	<body>
+		<!-- Comentario: Esta página muestra 6 Pokémon aleatorios usando la PokeAPI.
+								 Pulsa el botón "Mostrar otros 6" para cargar otros Pokémon aleatoriamente. -->
+		<header class="site-header">
+			<div class="container header-inner">
+				<nav class="site-nav" style="margin:0 auto;">
+					<a href="index.html">Aleatorios</a>
+					<a href="list.html">Listado</a>
+				</nav>
+			</div>
+		</header>
+
+		<main id="pokemon-app">
+			<div class="container">
+				<h1>Pokémon aleatorios</h1>
+				<div class="controls">
+					<button id="refresh-btn" class="btn btn-primary btn-pill">Mostrar otros 6</button>
+
+					<!-- Enlace a la vista separada que muestra sólo la lista de nombres -->
+					<a href="list.html" class="btn btn-ghost btn-pill link-btn">Ver lista</a>
+				</div>
+				<div id="pokemon-list" class="pokemon-list">
+					<!-- Aquí van las tarjetas de Pokémon -->
+				</div>
+			</div>
+		</main>
+
+
+
+		<script src="static/js/index.js"></script>  
+	</body>
+</html>
+

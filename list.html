@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Listado de Pokémon - Sólo nombres</title>
+    <link rel="stylesheet" href="static/style/simple.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <nav class="site-nav" style="margin:0 auto;">
+          <a href="index.html">Aleatorios</a>
+          <a href="list.html">Listado</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <h1>Listado de Pokémon (sólo nombres)</h1>
+        <div class="top-controls">
+          <button id="scroll-top-btn" class="top-btn btn btn-ghost btn-pill">Ir arriba</button>
+        </div>
+
+        <section id="list-only-section">
+          <div id="list-only" class="all-pokemon-list">
+            <!-- Aquí van sólo los nombres (se irán añadiendo al hacer scroll) -->
+          </div>
+        </section>
+
+        <p style="margin-top:18px;"><a href="index.html">Volver a la página principal</a></p>
+      </div>
+    </main>
+
+    <!-- Botón fijo inferior para volver al inicio (botón flotante) -->
+    <a href="index.html" id="back-home-btn" class="btn btn-primary btn-floating">↩</a>
+
+    <script src="static/js/list.js"></script>
+  </body>
+</html>
